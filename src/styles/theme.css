@@ -1,0 +1,50 @@
+/* Agentkube's black and white look, applied through Starlight's own variables. */
+:root {
+  --sl-color-accent-low: #26262b;
+  --sl-color-accent: #d4d4d8;
+  --sl-color-accent-high: #f5f5f5;
+  --sl-color-text-invert: #060607;
+  --sl-color-black: #060607;
+  --sl-color-bg-nav: #0c0c0e;
+  --sl-color-bg-sidebar: #0c0c0e;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #ececef;
+  --sl-color-accent: #27272a;
+  --sl-color-accent-high: #060607;
+  --sl-color-text-invert: #ffffff;
+  --sl-color-black: #ffffff;
+  --sl-color-bg-nav: #ffffff;
+  --sl-color-bg-sidebar: #fafafa;
+}
+
+.site-title img {
+  height: 1.75rem;
+  width: auto;
+}
+
+.screenshot {
+  margin-block: 1.5rem;
+}
+
+.screenshot img {
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 0.75rem;
+  width: 100%;
+  height: auto;
+}
+
+.screenshot figcaption {
+  color: var(--sl-color-gray-3);
+  font-size: var(--sl-text-sm);
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+.downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-block: 1rem;
+}

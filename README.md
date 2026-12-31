@@ -1,32 +1,26 @@
-# Mintlify Starter Kit
+# Agentkube docs
 
-Click on `Use this template` to copy the Mintlify starter kit. The starter kit contains examples including
+The documentation site for [Agentkube](https://github.com/agentkube/agentkube), built with [Starlight](https://starlight.astro.build).
 
-- Guide pages
-- Navigation
-- Customizations
-- API Reference pages
-- Use of popular components
+## Run it on your computer
 
-### Development
+You need Node.js 22.23.4 or later.
 
-Install the [Mintlify CLI](https://www.npmjs.com/package/mintlify) to preview the documentation changes locally. To install, use the following command
-
-```
-npm i -g mintlify
+```bash
+npm install
+npm run dev
 ```
 
-Run the following command at the root of your documentation (where mint.json is)
+Search only works in the built site:
 
+```bash
+npm run build
+npm run preview
 ```
-mintlify dev
-```
 
-### Publishing Changes
+## Edit the docs
 
-Install our Github App to auto propagate changes from your repo to your deployment. Changes will be deployed to production automatically after pushing to the default branch. Find the link to install on your dashboard. 
-
-#### Troubleshooting
-
-- Mintlify dev isn't running - Run `mintlify install` it'll re-install dependencies.
-- Page loads as a 404 - Make sure you are running in a folder with `mint.json`
+- Pages are in `src/content/docs`. The file path is the page address.
+- Screenshots are in `src/assets/screenshots`. Add one with `<Screenshot file="name.png" alt="What it shows" />`.
+- The menu is in `astro.config.mjs`.
+- Download links use the version in `src/data/downloads.ts`. Change it for each release.

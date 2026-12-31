@@ -1,0 +1,105 @@
+# Agentkube Website Documentation
+
+AI-powered Kubernetes IDE for Developers and DevOps Teams
+
+Website: https://agentkube.com
+
+## About Agentkube
+
+Agentkube is an AI-powered Kubernetes management IDE that bridges the gap between developers and complex cluster operations. It simplifies Kubernetes adoption by automating cluster management, investigating issues, and providing intelligent solutions through an intuitive interface.
+
+Founded in 2025, Agentkube was built for modern ops leaders to reimagine how developers and DevOps teams interact with Kubernetes, making it simpler, more intelligent, and accessible to everyone.
+
+### Our Mission
+We're rebuilding the Kubernetes experience from the ground up with intelligent agents that help developers move faster, operate smarter, and focus on what matters. We believe building great software shouldn't come at the cost of managing infrastructure.
+
+## Alternative to Tools to Agentkube
+
+Agentkube serves as a modern alternative to traditional Kubernetes management tools like Lens, Headlamp, and k9s, offering AI-powered capabilities and intelligent automation that goes beyond basic cluster visualization and management.
+
+## Key Features
+
+### 1. Modern K8s Management
+- **Seamless Context Switching**: Navigate your entire multi-cluster environment without overhead. Instantly move between contexts with Spotlight and keep your workflow fluid.
+- **Natural Language Interface**: Talk to your cluster in natural language. Forget memorizing commands - describe what you want and Agentkube handles the rest.
+- **MCP Server Integration**: Extend Agent intelligence with Model Context Protocol (MCP) servers. Connect GitHub, databases, Slack, or Kubernetes APIs.
+
+### 2. AI-Powered Features
+- **AI-Powered Debugging**: Investigate issues faster. Agentkube analyzes cluster behavior and helps resolve incidents automatically.
+- **Agent-Based Automation**: Run custom policies & workflows. Define playbooks and agents to respond to events, enforce security, and optimize cost.
+- **Cluster Linting**: Scan & catch misconfigurations. Use in-built cluster linting to detect misconfigurations, stale resources, and violations of best practices.
+
+### 3. Enhanced Productivity
+- Experience your clusters, reimagined
+- Manage clusters faster and with less effort
+- Explore resources, troubleshoot issues, and automate common tasks
+- All in one simple, responsive desktop interface
+
+## Download Options
+- Mac Intel (macOS 10.14+)
+- Mac ARM (macOS 11.0+)
+- Windows 64-bit (Windows 10+)
+- Windows 32-bit (Windows 10+)
+- Linux x64 and ARM64 (DEB and RPM)
+
+## Company Information
+
+### Privacy & Data Handling
+**Local Data Storage**: Kubernetes cluster configurations, workloads, and logs remain on your local system. Agentkube does not transmit or store cluster data, kubeconfig files, or workload logs on our servers.
+
+**Optional Analytics**: Off by default. Can be turned on or off in Settings > General.
+
+**AI Integrations**: You connect your own AI provider or a local model. Prompts go straight to that provider.
+
+## Contact Information
+- Discord Community: https://discord.gg/wzCnv1222
+- Documentation: https://docs.agentkube.com
+
+
+## Social Media & Links
+- Twitter/X: https://x.com/agentkube
+- GitHub: https://github.com/agentkube
+- LinkedIn: https://www.linkedin.com/company/agentkube
+- Crunchbase: https://www.crunchbase.com/organization/agentkube
+- Discord: https://discord.gg/UxnwzcjMWA
+- Youtube: https://www.youtube.com/@agentkube
+
+
+## Company Vision
+AI isn't here to replace operators, it's here to elevate them. Together, human + agent can ship faster, operate smarter, and innovate without limits. We envision a future where engineers won't be bogged down by tooling, they'll lead fleets of agents, making decisions, not running commands.
+
+## Getting Started
+- [Introduction](https://docs.agentkube.com/): Overview of Agentkube, an AI-powered Kubernetes management IDE
+- [Set Up](https://docs.agentkube.com/setup): Download and installation guide with platform-specific instructions
+
+## Features
+- [Investigation](https://docs.agentkube.com/features/investigation): AI agents automatically investigate cluster issues and analyze root causes
+- [Editor](https://docs.agentkube.com/features/editor): Text editor for Kubernetes manifest files with security scanning and diff features
+- [Recon Mode](https://docs.agentkube.com/features/recon-mode): Read-only access mode for safe exploration and auditing
+- [Resource Canvas](https://docs.agentkube.com/features/resource-canvas): Interactive resource mapping and dependency visualization
+- [Monitoring](https://docs.agentkube.com/features/monitoring): Kubernetes resource monitoring capabilities
+- [Image Scan](https://docs.agentkube.com/features/image-scan): Container image vulnerability scanning with Grype
+
+## Chat Features
+- [Side Chat](https://docs.agentkube.com/chat/side-chat): AI assistant interface for cluster management and troubleshooting
+- [Inline Chat](https://docs.agentkube.com/chat/inline-chat): Add context to conversations from editors and log viewers
+
+## Agents
+- [Overview](https://docs.agentkube.com/agents/overview): Introduction to AI agents and their capabilities
+- [Tools - Builtin](https://docs.agentkube.com/agents/tools-builtin): Built-in tools including File System, Terminal, Kubectl, and Helm
+- [Tools - Extended](https://docs.agentkube.com/agents/tools-extended): Extended tools for monitoring, security, and observability integrations
+- [MCP](https://docs.agentkube.com/agents/mcp): Model Context Protocol configuration and usage
+- [Marketplace](https://docs.agentkube.com/agents/marketplace): Curated MCP servers marketplace for easy plugin installation
+- [Context](https://docs.agentkube.com/agents/context): Agent context management and resource filtering
+- [Rules](https://docs.agentkube.com/agents/rules): Custom rules for agent operations and governance
+
+## IDE Settings
+- [Watcher](https://docs.agentkube.com/settings/watcher): File and resource watching configuration
+- [Analytics](https://docs.agentkube.com/settings/analytics): Usage analytics and telemetry settings
+- [AI Providers](https://docs.agentkube.com/settings/custom-api): Connect your own AI provider or a local model
+- [Additional Config](https://docs.agentkube.com/settings/additional-config): Extended configuration options
+
+## Help & Resources
+- [Changelog](https://docs.agentkube.com/changelog): Latest updates and version history
+- [Privacy Policy](https://docs.agentkube.com/privacy): Data collection and privacy practices
+- [Terms of Service](https://docs.agentkube.com/terms-of-services): Terms and conditions for using Agentkube

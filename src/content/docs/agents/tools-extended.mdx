@@ -1,0 +1,127 @@
+---
+title: 'Tools - Extended'
+---
+
+import Screenshot from '../../../components/Screenshot.astro';
+
+Agentkube supports extended tools that enhance your Kubernetes environment with specialized monitoring, security scanning, and operational capabilities. These tools require configuration and are stored per cluster in `~/.agentkube/additionalConfig.yaml`.
+
+<Screenshot
+  file="agent-tools.png"
+  alt="Agent tools settings showing built-in and extended tools configuration"
+  caption="Agent tools configuration interface"
+/>
+
+## Configuration Management
+
+Extended tools are configured per cluster context and stored in your `~/.agentkube/additionalConfig.yaml` file. Each tool requires specific configuration parameters and can be enabled/disabled independently for each cluster.
+
+### Configuration Structure
+```yaml
+clusters:
+  cluster-name:
+    tool-name:
+      enabled: true/false
+      # tool-specific configuration parameters
+```
+
+## Docker
+
+Container platform for building, shipping, and running applications.
+
+| Setting | Type | What it is |
+|---------|------|------------|
+| `url` | string | Custom registry URL (defaults to Docker Hub) |
+| `endpoint` | string | Authentication endpoint for private registries |
+| `user` | string | Registry username (optional) |
+| `key` | string | Personal Access Token or password (optional) |
+
+## ArgoCD
+
+Declarative GitOps continuous delivery tool for Kubernetes.
+
+| Setting | Type | What it is |
+|---------|------|------------|
+| `service_address` | string | Internal Kubernetes service address (required) |
+| `url` | string | External ArgoCD URL for browser access (optional) |
+| `token` | string | ArgoCD authentication token (required) |
+
+## Prometheus
+
+Monitoring and alerting toolkit with time series database.
+
+| Setting | Type | What it is |
+|---------|------|------------|
+| `url` | string | Prometheus server URL (required) |
+| `namespace` | string | Kubernetes namespace where Prometheus is deployed (required) |
+| `service_address` | string | Internal service address for cluster access (optional) |
+| `basic_auth` | object | Username and password for authentication (optional) |
+| `token` | string | Bearer token for authentication (optional) |
+
+## Trivy
+
+Vulnerability scanner for containers, filesystems, and Git repositories.
+
+| Setting | Type | What it is |
+|---------|------|------------|
+| `url` | string | Trivy server URL (required) |
+| `token` | string | Authentication token for Trivy server (optional) |
+
+## Grafana
+
+Visualization and analytics platform for monitoring data.
+
+| Setting | Type | What it is |
+|---------|------|------------|
+| `url` | string | Grafana server URL (required) |
+| `api_token` | string | Grafana API key for authentication (required) |
+| `basic_auth` | object | Username and password authentication (optional) |
+
+## Datadog
+
+Cloud monitoring platform for infrastructure, applications, and logs.
+
+| Setting | Type | What it is |
+|---------|------|------------|
+| `url` | string | Datadog API URL (defaults to US1 region) |
+| `api_token` | string | Datadog API key (required) |
+| `key` | string | Datadog application key (required) |
+
+## Tempo
+
+High-scale distributed tracing backend by Grafana.
+
+## Loki
+
+Log aggregation system designed to store and query logs efficiently.
+
+## Alertmanager
+
+Handles alerts sent by Prometheus server and routes them to receivers.
+
+| Setting | Type | What it is |
+|---------|------|------------|
+| `url` | string | Alertmanager server URL (required) |
+| `token` | string | Authentication token (optional) |
+| `basic_auth` | object | Username and password authentication (optional) |
+
+## SigNoz
+
+Open-source observability platform with APM, logs, and metrics.
+
+| Setting | Type | What it is |
+|---------|------|------------|
+| `url` | string | SigNoz server URL (required) |
+| `api_token` | string | Authentication token (optional) |
+| `basic_auth` | object | Username and password authentication (optional) |
+
+## OpenCost
+
+Real-time cost monitoring and optimization for Kubernetes.
+
+| Setting | Type | What it is |
+|---------|------|------------|
+| `service_address` | string | Internal Kubernetes service address (required) |
+| `namespace` | string | Kubernetes namespace where OpenCost is deployed (required) |
+| `url` | string | External OpenCost URL (optional) |
+| `token` | string | Authentication token (optional) |
