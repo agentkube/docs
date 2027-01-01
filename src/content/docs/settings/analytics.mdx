@@ -1,0 +1,29 @@
+---
+title: 'Analytics'
+description: 'Usage analytics are off unless you turn them on'
+---
+
+import Screenshot from '../../../components/Screenshot.astro';
+
+Usage analytics are off by default. If you turn them on, Agentkube sends a small number of usage events, such as a changed setting, to the Agentkube project.
+
+## Turn analytics on or off
+
+<Screenshot
+  file="general.png"
+  alt="General settings showing the analytics switch and other options"
+  caption="General settings with analytics configuration"
+/>
+
+1. Go to **Settings** > **General**
+2. Turn the analytics switch on or off
+
+You can also edit `~/.agentkube/settings.json`:
+
+```json
+{
+  "general": {
+    "usageAnalytics": false
+  }
+}
+```

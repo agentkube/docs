@@ -1,0 +1,24 @@
+---
+title: "Recon Mode"
+---
+
+import Screenshot from '../../../components/Screenshot.astro';
+
+Recon Mode is for looking around a cluster without changing it, such as during an audit, a compliance check or troubleshooting. It tells the AI to only read from your cluster.
+
+:::caution
+Recon Mode guides the AI. It doesn't replace Kubernetes permissions. If a cluster must not be changed, connect with an account that has read-only access.
+:::
+
+<Screenshot
+  file="recon-mode.png"
+  alt="Recon Mode interface displaying safe cluster exploration capabilities"
+  caption="Recon Mode interface showing read-only cluster exploration"
+/>
+
+## Invoke Recon Mode
+
+To activate or deactivate recon mode for read-only access:
+
+1. Open the Agentkube app and look for the toggle button on the top right
+2. Or use the shortcut (macOS: `Command + /`; Windows/Linux: `Alt + /`)

@@ -1,0 +1,65 @@
+/* Opening a page: the header and menu stay still while the page fades in.
+   Browsers without cross-page view transitions open the page as normal. The rule that
+   turns this on is inline in astro.config.mjs, so it is ready in time. */
+
+header.header {
+  view-transition-name: docs-header;
+}
+
+@media (min-width: 50rem) {
+  .sidebar-pane {
+    view-transition-name: docs-menu;
+  }
+}
+
+@media (min-width: 72rem) {
+  .right-sidebar {
+    view-transition-name: docs-toc;
+  }
+}
+
+::view-transition {
+  background: var(--sl-color-bg);
+}
+
+/* Swap these at once, so they look as if they never reloaded. */
+::view-transition-old(docs-header),
+::view-transition-old(docs-menu) {
+  display: none;
+}
+::view-transition-new(docs-header),
+::view-transition-new(docs-menu) {
+  animation: none;
+}
+
+::view-transition-old(root) {
+  animation: docs-page-out 160ms ease-in both;
+}
+::view-transition-new(root) {
+  animation: docs-page-in 500ms cubic-bezier(0.2, 0, 0, 1) 120ms both;
+}
+::view-transition-old(docs-toc),
+::view-transition-new(docs-toc) {
+  animation-duration: 400ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
+@keyframes docs-page-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes docs-page-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}

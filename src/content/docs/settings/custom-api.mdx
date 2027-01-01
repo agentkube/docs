@@ -1,0 +1,53 @@
+---
+title: 'AI Providers'
+description: 'Connect your own AI provider, or run a model on your own computer'
+---
+
+Agentkube uses your own AI provider account. You add a key, choose a model, and pay the provider directly. If you'd rather keep everything on your own computer or network, you can connect a local model instead.
+
+Clusters, logs, the terminal and the rest of Agentkube work without an AI provider.
+
+:::note
+These steps are for the next release. In v0.0.12, AI chat may not start unless you use an OpenAI key.
+:::
+
+## Connect a provider
+
+1. Click **Connect provider** in the bar at the bottom of the window
+2. Choose a provider
+3. Enter your API key, or the address of your local model
+4. Click **Connect**
+
+Then go to **Settings** > **Models** to choose which models appear in the model menu.
+
+## Supported providers
+
+| Provider | What you need |
+|----------|---------------|
+| OpenRouter, OpenAI, Anthropic, Google, Mistral, Groq, Cohere | An API key |
+| Azure OpenAI | Base URL, deployment name and API key |
+| Ollama | The address of your Ollama server, usually `http://127.0.0.1:11434/v1` |
+| vLLM | The address of your vLLM server, usually `http://localhost:8000/v1` |
+
+## Where your key is kept
+
+Your key is saved in `~/.agentkube/settings.json` on your computer.
+
+:::caution
+The key is encoded in base64, which is not encryption. Anyone who can read this file can read your key, so don't share it or commit it to Git.
+:::
+
+## Where your prompts go
+
+Agentkube sends your prompts straight to the provider you choose. They can include cluster details, logs and files that you or the AI add to the chat. The provider's own terms and privacy policy apply.
+
+With Ollama or vLLM, prompts go only to the address you entered.
+
+## If a provider doesn't work
+
+- Check that the key is valid and has access to the model you chose
+- Check that your provider account has credit
+- For a local model, check that the server is running and the address is right
+- Look in `orchestrator-error.log`. See [where to find the logs](/resources/troubleshooting#accessing-logs)
+
+You are responsible for any charges from your provider.

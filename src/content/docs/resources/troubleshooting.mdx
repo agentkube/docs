@@ -1,0 +1,69 @@
+---
+title: 'Troubleshooting'
+---
+
+Agentkube issues can stem from network connectivity, app data, or system problems. Try these troubleshooting steps.
+
+- [Reporting an Issue](#reporting-an-issue): Steps to report an issue to the Agentkube team
+
+## Troubleshooting
+
+### Clear app data
+
+This permanently deletes your settings, AI provider keys, rules and chat history. Quit Agentkube first, and copy the `.agentkube` folder in your home folder somewhere safe if you want to keep them. Your kubeconfig file and clusters are not affected.
+
+Agentkube stores app data outside the app for restoration between updates and reinstallations.
+
+**Windows:** Run these commands in Command Prompt:
+```
+rd /s /q "%USERPROFILE%\AppData\Local\Programs\Agentkube"
+rd /s /q "%USERPROFILE%\AppData\Local\platform.agentkube.app"
+rd /s /q "%USERPROFILE%\AppData\Roaming\platform.agentkube.app"
+rd /s /q "%USERPROFILE%\.agentkube"
+```
+
+**MacOS:** Run `rm -rf ~/.agentkube ~/Library/Application\ Support/platform.agentkube.app` in Terminal.
+
+**Linux:** Run `rm -rf ~/.agentkube ~/.config/platform.agentkube.app/` in Terminal.
+
+### Uninstall Agentkube
+
+**Windows:** Search "Add or Remove Programs" in Start Menu, find "Agentkube", click "Uninstall".
+
+**MacOS:** Open Applications folder, right-click "Agentkube", select "Move to Trash".
+
+**Linux:**
+- For .deb packages: `sudo apt remove agentkube`
+- For .rpm packages: `sudo dnf remove agentkube` or `sudo yum remove agentkube`
+
+### Reinstall Agentkube
+
+Reinstall Agentkube. See [Set Up](/setup) for when the next version is available. Without cleared app data, Agentkube restores to its previous state. Otherwise, you get a fresh install.
+
+## Accessing Logs
+
+Agentkube logs can help diagnose issues. The logs are located at:
+
+**MacOS:** `~/Library/Logs/platform.agentkube.app/`
+
+**Windows:** `%APPDATA%/platform.agentkube.app/logs/`
+
+**Linux:** `~/.config/platform.agentkube.app/logs/`
+
+The binary logs include:
+- `orchestrator.log` and `orchestrator-error.log`
+- `operator.log` and `operator-error.log`
+
+## Reporting an Issue
+
+If these steps don't help, report an issue on [GitHub Issues](https://github.com/agentkube/agentkube/issues).
+
+For quick resolution, provide:
+
+**Screenshot of Issue:** Capture a screenshot, redact sensitive information.
+
+**Steps to Reproduce:** Document exact steps to reproduce the issue.
+
+**System Information:** Get system info from: `Agentkube` > `Settings` > `Updates`
+
+**Logs:** Access logs from the locations mentioned above.
