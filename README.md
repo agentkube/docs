@@ -26,7 +26,7 @@ npm run preview
 
 ## Publish
 
-The site is the `agentkube-docs` Worker on Cloudflare, set up in `wrangler.jsonc`.
+The site is the `agentkube-docs` Worker on Cloudflare, set up in `wrangler.jsonc`. The `docs.agentkube.com` domain is connected in the Cloudflare dashboard, under the Worker's **Domains** tab.
 
 ```bash
 npm run build

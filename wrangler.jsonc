@@ -4,7 +4,6 @@
   "compatibility_date": "2026-12-31",
   "workers_dev": true,
   "preview_urls": false,
-  "routes": [{ "pattern": "docs.agentkube.com", "custom_domain": true }],
   "assets": {
     "directory": "./dist",
     "html_handling": "auto-trailing-slash",
