@@ -2,48 +2,21 @@
 title: "Set Up"
 ---
 
-import { Tabs, TabItem } from '@astrojs/starlight/components';
-import Downloads from '../../components/Downloads.astro';
-
-To get started, please ensure that your device meets the requirements, click the download link, and follow the instructions to install and run Agentkube.
-
-<Tabs>
-<TabItem label="Mac">
-**Minimum OS Version:** macOS 10.14
-
-<Downloads platform="mac" />
-
-Or install it with [Homebrew](https://brew.sh):
-
-```bash
-brew install --cask agentkube
-```
-</TabItem>
-
-
-<TabItem label="Windows">
-**Minimum OS Version:** Windows 10
-
-<Downloads platform="windows" />
-
-:::caution
-**IMPORTANT (UNSIGNED APPS):** The Windows desktop version is not signed and the OS will try to block the app from running. When Windows warns you that the application is not signed, choose **"More info > Run anyway"** to proceed with the installation.
+:::note[New release coming soon]
+Downloads are paused while we prepare the next version. Watch [GitHub releases](https://github.com/agentkube/agentkube/releases) to hear when it's ready.
 :::
-</TabItem>
 
+## Requirements
 
-<TabItem label="Linux">
-**Minimum OS Version:** Most modern Linux distributions
-
-<Downloads platform="linux" />
-
-</TabItem>
-</Tabs>
+| System | Minimum version |
+|--------|-----------------|
+| Mac | macOS 10.14 |
+| Windows | Windows 10 |
+| Linux | Most modern distributions |
 
 ## Getting Started
 
 Once you have downloaded and installed Agentkube:
-
 
 1. **Open Agentkube.** It reads the clusters in your kubeconfig file, usually `~/.kube/config`.
 2. **Choose a cluster** to open its overview.

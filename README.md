@@ -23,4 +23,14 @@ npm run preview
 - Pages are in `src/content/docs`. The file path is the page address.
 - Screenshots are in `src/assets/screenshots`. Add one with `<Screenshot file="name.png" alt="What it shows" />`.
 - The menu is in `astro.config.mjs`.
-- Download links use the version in `src/data/downloads.ts`. Change it for each release.
+
+## Publish
+
+The site is the `agentkube-docs` Worker on Cloudflare, set up in `wrangler.jsonc`.
+
+```bash
+npm run build
+npx wrangler@4.177.0 deploy
+```
+
+Old addresses are redirected in `public/_redirects`. Security headers are in `public/_headers`.
